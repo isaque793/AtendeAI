@@ -1,0 +1,26 @@
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Dados persistentes do Docker
+postgres_data/
+n8n_data/
+
+# Logs
+*.log
+logs/
+
+# Arquivos temporários
+.tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
