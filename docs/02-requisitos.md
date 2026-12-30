@@ -76,17 +76,8 @@ O sistema deverá manter informações dos profissionais da barbearia, incluindo
 - Nome.
 - Serviços realizados.
 - Horários de atendimento.
-- Identificação da agenda correspondente.
+- Identificação na agenda geral.
 - Situação cadastral (ativo ou inativo).
-
-### RF16 - Quando o cliente não tiver preferência por profissional:
-- O AtendeAI identifica o serviço solicitado.
-- Consulta quais profissionais estão habilitados para realizá-lo.
-- Consulta os compromissos na agenda geral.
-- Verifica a disponibilidade dos profissionais considerando os horários já ocupados.
-- Seleciona o primeiro profissional que tiver disponibilidade.
-- Apresenta o horário ao cliente.
-- Após a confirmação, registra o compromisso na agenda geral, identificando o profissional.
 
 ## 3. Requisitos não funcionais
 
@@ -140,7 +131,6 @@ Para manter o desenvolvimento controlado, a primeira versão considerará:
 - Um fluxo de atendimento automatizado.
 - Um responsável humano para receber transferências.
 - Cadastro inicial de múltiplos profissionais.
-- Uma agenda individual por profissional no Google Calendar.
 - Serviços associados aos profissionais habilitados.
 
 Funcionalidades como múltiplas unidades, múltiplos estabelecimentos, pagamentos online e gestão financeira não fazem parte do escopo inicial.
